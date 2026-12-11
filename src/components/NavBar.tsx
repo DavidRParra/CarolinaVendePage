@@ -38,8 +38,8 @@ function NavBar() {
                             className="w-[8rem] md:w-[10rem]"
                         />
 
-                        <h1 className={`${greatVibes.className} text-red-700`}>
-                            CarolinaVende
+                        <h1 className={`${greatVibes.className} text-red-700 text-6xl md:text-7xl font-bold mt-1`}>
+                            Carolina Vende
                         </h1>
 
                         {/* Tarjeta desplegable al hacer hover en desktop */}
